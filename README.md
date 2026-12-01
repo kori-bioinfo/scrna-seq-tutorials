@@ -1,7 +1,10 @@
-# Computational Biology and Bioinformatics Tutorials & Analysis 
- 
-This repository documents computational workflows, dynamical modeling pipelines, and immunoinformatics tutorials. 
- 
-## Contents 
-- **Dengue_STG_analysis.ipynb**: Discrete dynamical simulation of a 43-node Boolean network modeling dengue immunopathogenesis. Implements synchronous and asynchronous state transition graphs (STG), fixed-point/cycle attractor detection, and stochastic ensemble trajectory analysis. 
-- **Single-Cell Analysis**: Workflows for scRNA-seq and TCR repertoire analysis (in progress).
+# Computational Biology & Bioinformatics Tutorials
+
+A curated collection of computational biology workflows, single-cell analysis pipelines, and discrete dynamic modeling tutorials.
+
+---
+
+## Contents
+
+- **01_pbmc3k_scanpy_tutorial.ipynb**: End-to-end single-cell RNA-seq (scRNA-seq) workflow on 10x Genomics PBMC 3k data using Scanpy. Covers quality control, count normalization, HVG selection, PCA, UMAP projection, Leiden clustering, and canonical marker-based cell type annotation.
+- **Dengue_STG_analysis.ipynb**: Discrete dynamical simulation and Boolean network modeling of dengue immunopathogenesis. Evaluates synchronous and asynchronous state transition graphs (STGs), fixed-point and cyclic attractors, and stochastic ensemble trajectory dynamics. git add README.md
